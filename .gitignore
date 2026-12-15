@@ -1,0 +1,6 @@
+tests/*.wav
+tests/*.aif
+tests/*.aep
+tests/result.txt
+__pycache__/
+*.zip

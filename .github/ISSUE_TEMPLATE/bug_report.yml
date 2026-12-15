@@ -1,0 +1,38 @@
+name: 反馈问题
+description: 音乐对不上、响两遍、报错等
+labels: [bug]
+body:
+  - type: input
+    id: ae
+    attributes:
+      label: After Effects 版本和系统
+      placeholder: 例如 AE 2025 (25.1)，Windows 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 插件版本
+      placeholder: 例如 1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你做了哪几步，结果是什么，本来应该怎样
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: 面板上显示的文字
+      description: 点完按钮后，按钮下面的那几行，截图也可以
+  - type: checkboxes
+    id: nest
+    attributes:
+      label: 你的项目里有没有这些
+      options:
+        - label: 预合成图层做过时间伸缩或倒放
+        - label: 预合成图层开了时间重映射
+        - label: 同一个子合成用了好几次
